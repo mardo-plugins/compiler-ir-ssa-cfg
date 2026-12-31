@@ -1,0 +1,12 @@
+{
+  "name": "mardo.compiler-ir-ssa-cfg",
+  "version": "0.9.0",
+  "private": true,
+  "description": "Explore three-address code and structured programs with dominance, SSA, liveness, optimization, execution traces and exportable control-flow diagrams.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node test/run.mjs && node test/property.test.mjs && node test/edge-cases.test.mjs",
+    "verify": "node test/verify.mjs"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "api": 1,
+  "id": "mardo.compiler-ir-ssa-cfg",
+  "name": "SSA Studio",
+  "version": "0.9.0",
+  "minMardo": "1.2.8",
+  "description": "Explore three-address code and structured programs with dominance, SSA, liveness, optimization, execution traces and exportable control-flow diagrams.",
+  "main": "main.js",
+  "scope": "editor",
+  "documents": [
+    "*.md",
+    "*.markdown",
+    "*.mdown"
+  ],
+  "permissions": [
+    "clipboard"
+  ],
+  "commands": [
+    {
+      "id": "ssa-cfg",
+      "title": "SSA Studio · Show control-flow graph"
+    },
+    {
+      "id": "ssa-tree",
+      "title": "SSA Studio · Show dominator tree"
+    },
+    {
+      "id": "ssa-optimized",
+      "title": "SSA Studio · Show optimized graph"
+    },
+    {
+      "id": "ssa-inspect",
+      "title": "SSA Studio · Inspect a basic block"
+    },
+    {
+      "id": "ssa-run",
+      "title": "SSA Studio · Compare execution traces"
+    },
+    {
+      "id": "ssa-copy-report",
+      "title": "SSA Studio · Copy analysis and IR"
+    },
+    {
+      "id": "ssa-copy-cfg",
+      "title": "SSA Studio · Copy control-flow SVG"
+    },
+    {
+      "id": "ssa-copy-tree",
+      "title": "SSA Studio · Copy dominator SVG"
+    },
+    {
+      "id": "ssa-copy-optimized",
+      "title": "SSA Studio · Copy optimized SVG"
+    }
+  ]
+}
